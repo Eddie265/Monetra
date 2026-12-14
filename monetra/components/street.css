@@ -1,0 +1,4 @@
+.street { display: grid; gap: clamp(10px, 1.1vw, 20px); overflow: hidden; }
+.street-row { display: flex; gap: clamp(10px, 1.1vw, 20px); width: max-content; will-change: transform; }
+.street figure { position: relative; height: clamp(220px, 28vw, 520px); overflow: hidden; }
+.street img { object-fit: cover; }
