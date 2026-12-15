@@ -1,0 +1,19 @@
+.sunset { height: 420svh; }
+.sunset[data-still="true"] { height: 240svh; }
+.sunset-stage { position: sticky; top: 0; height: 100svh; min-height: 480px; overflow: hidden; background: #dcd6cf; }
+.sunset-stage picture img, .sunset-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
+.sunset-one, .sunset-two { position: absolute; left: 67.5%; right: 12px; top: 35svh; }
+.sunset h1, .sunset-two .d { font-size: min(6.7vw, 17svh, 150px); line-height: 0.92; letter-spacing: -0.032em; }
+.sunset-one .e { margin-top: clamp(14px, 2.6svh, 28px); max-width: 17em; }
+.sunset-two { color: var(--lime); visibility: hidden; opacity: 0; }
+.sunset-two .btn { margin-top: clamp(20px, 4svh, 40px); }
+.sunset-cap { position: absolute; left: var(--pad); right: var(--pad); bottom: 24px; display: flex; align-items: center; gap: 12px; color: var(--night); transition: color 0.8s; }
+.sunset-cap[data-dark="true"] { color: var(--lime); }
+.sunset-cap svg { width: 14px; }
+.sunset-cap i { position: relative; flex: 1; height: 1px; background: currentColor; }
+.sunset-cap i::after { content: ""; position: absolute; left: calc(var(--q, 0) * 100%); top: -4px; width: 9px; height: 9px; margin-left: -4px; border-radius: 50%; background: currentColor; }
+@media (max-aspect-ratio: 4/5) {
+  .sunset-one, .sunset-two { left: var(--pad); right: var(--pad); top: calc(var(--nav) + 28px); }
+  .sunset h1, .sunset-two .d { font-size: min(17.5vw, 13svh); }
+  .sunset-stage picture img, .sunset-stage canvas { object-position: 50% 50%; }
+}

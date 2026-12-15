@@ -1,0 +1,21 @@
+.start { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; padding-block: var(--gap); }
+.start h2 { grid-column: 1 / -1; margin-bottom: clamp(40px, 6vw, 110px); }
+.start-a { grid-column: 1 / 8; }
+.start-b { grid-column: 9 / 13; display: flex; flex-direction: column; justify-content: space-between; gap: 56px; }
+.start-b figure { width: 78%; align-self: flex-end; }
+.three { padding-top: var(--gap); }
+.three-top { margin-bottom: clamp(40px, 5vw, 88px); }
+.hill { padding-block: var(--gap); scroll-margin-top: 0; }
+.hill-top { display: flex; justify-content: space-between; align-items: end; gap: 32px 8vw; margin-bottom: clamp(32px, 4vw, 72px); }
+.hill-top h2 { flex: none; font-size: clamp(34px, 5.4vw, 108px); }
+.hill-top .e { flex: 0 1 22em; }
+.promise { position: relative; height: max(100svh, 620px); }
+.promise-pic, .promise-pic .lit { position: absolute; inset: 0; }
+.promise-say { position: absolute; left: var(--pad); bottom: 0; width: min(440px, 100% - var(--pad) * 2); padding: 36px 32px 44px; }
+.promise-say .e { margin-top: 18px; }
+@media (max-width: 760px) {
+  .start-a, .start-b { grid-column: 1 / -1; }
+  .start-b { margin-top: 40px; }
+  .hill-top { display: grid; }
+  .hill-top .e { flex: none; }
+}

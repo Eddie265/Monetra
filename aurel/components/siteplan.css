@@ -1,0 +1,33 @@
+.site { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); gap: clamp(24px, 3.5vw, 64px); align-items: stretch; }
+.site-map { display: flex; flex-direction: column; }
+.site-kinds { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-bottom: 18px; }
+.site-kinds button { height: 44px; border-bottom: 2px solid transparent; color: var(--ink-2); font-size: 16px; transition: color 0.4s, border-color 0.4s; }
+.site-kinds button span { font-size: 13px; margin-left: 4px; }
+.site-kinds button[aria-pressed="true"] { color: var(--night); border-color: var(--light); }
+.site-map svg { width: 100%; height: auto; background: #e4ddd0; }
+.plot { cursor: pointer; transition: opacity 0.6s; outline: none; }
+.plot[data-off="true"] { opacity: 0.22; }
+.plot-w { fill: var(--paper); transition: fill 0.5s; }
+.plot-d { fill: var(--night); transition: fill 0.5s; }
+.plot-n { font: 500 5.2px var(--instrument), sans-serif; fill: var(--ink-2); }
+.plot:hover .plot-w { fill: #fff; }
+.plot:hover .plot-d { fill: var(--light); }
+.plot[aria-checked="true"] .plot-w { fill: var(--night); }
+.plot[aria-checked="true"] .plot-d { fill: #ffd9a0; }
+.plot[aria-checked="true"] .plot-n { fill: var(--night); font-weight: 700; }
+.plot:focus-visible .plot-w { stroke: var(--light); stroke-width: 2; }
+.plot-sea { font: 500 5.6px var(--instrument), sans-serif; fill: var(--lime); }
+.site-card { display: flex; flex-direction: column; background: var(--paper); }
+.site-pic { position: relative; flex: 1; min-height: 220px; overflow: hidden; }
+.site-pic img { object-fit: cover; opacity: 0; transition: opacity 0.9s var(--slow); }
+.site-pic img[data-on="true"] { opacity: 1; }
+.site-text { padding: clamp(20px, 2vw, 34px); }
+.site-text h3 { margin: 6px 0 18px; }
+.site-text dl div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-top: 1px solid var(--rule); }
+.site-go { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 20px; }
+@media (max-width: 900px) {
+  .site { grid-template-columns: minmax(0, 1fr); }
+  .site-kinds { gap: 0 20px; }
+  .plot-n { font-size: 7px; }
+  .site-pic { min-height: 56vw; }
+}
